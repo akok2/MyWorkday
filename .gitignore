@@ -1,0 +1,17 @@
+node_modules/
+out/
+release/
+dist/
+*.db
+*.db-wal
+*.db-shm
+*.log
+.DS_Store
+Thumbs.db
+*.xlsx
+!tests/fixtures/*.xlsx
+.vite/
+coverage/
+
+# uçtan uca test çıktıları
+e2e/screenshots/
