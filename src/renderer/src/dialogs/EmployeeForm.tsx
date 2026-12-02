@@ -79,7 +79,7 @@ export function EmployeeForm({ employee, onClose }: { employee?: Employee; onClo
         <Field label="İşe giriş tarihi" hint="Yıllık izin hakkı bu tarihe göre doğar.">
           <input type="date" className="input" value={f.hireDate ?? ''} max="2100-12-31" onChange={(e) => set('hireDate', e.target.value || null)} />
         </Field>
-        <Field label="Doğum tarihi" hint="18 yaş altı / 50 yaş üstü kuralı için.">
+        <Field label="Doğum tarihi" hint="18 yaş ve altı / 50 yaş ve üstü kuralı için.">
           <input type="date" className="input" value={f.birthDate ?? ''} max={today} onChange={(e) => set('birthDate', e.target.value || null)} />
         </Field>
         <Field label="Departman">
