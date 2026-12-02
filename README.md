@@ -7,6 +7,8 @@ Excel'de tutulan yıllık izin çizelgesinin yerini alır; izin hakkını yaşa 
 
 ![Personel listesi](docs/ekran-personel.png)
 
+**Ayrıntılı anlatım için [Kullanım Kılavuzu (PDF)](docs/MyWorkday-Kullanim-Kilavuzu.pdf)** — kurulumdan yedeklemeye adım adım, ekran görüntüleriyle.
+
 ## Neler yapar?
 
 - **Personel kartları** — işe giriş, doğum tarihi, departman, görev; her personel için hak ediş dökümü ve bakiye.
