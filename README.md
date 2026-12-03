@@ -37,9 +37,11 @@ Kurulum dosyaları bu deponun **Actions** sekmesinde, son başarılı "Derle ve 
 
 ### Windows
 
+> Adım adım, ayrıntılı anlatım için: **[Windows Kurulum Kılavuzu (PDF)](docs/MyWorkday-Windows-Kurulum-Kilavuzu.pdf)**
+
 1. `MyWorkday-Kurulum-…-windows.exe` dosyasını çalıştırın.
-2. Uygulama imzalı olmadığı için Windows "Bilgisayarınızı koruduk" uyarısı gösterebilir: **Ek bilgi → Yine de çalıştır**.
-3. Kurulum sihirbazını tamamlayın. "Yalnızca benim için" seçeneğiyle kurulumda yönetici yetkisi gerekmez.
+2. Uygulama imzalı olmadığı için Windows şu uyarıyı gösterebilir: "Windows bilgisayarınızı korudu". **Ek bilgi → Yine de çalıştır**.
+3. Kurulum sihirbazını tamamlayın. "Sadece benim için" seçeneğiyle kurulumda yönetici yetkisi gerekmez.
 
 ### macOS (Apple Silicon ve Intel)
 
